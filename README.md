@@ -35,7 +35,7 @@ I design, build, and scale reliable cloud infrastructure and automated delivery 
 
 ### 📫 How to Reach Me
 
-- **LinkedIn:**
+- **LinkedIn:** [https://www.linkedin.com/in/harshal-dhamane-065b90a2/]
 - **GitHub:** [github.com/harshal00024](https://github.com/harshal00024)
 
 
