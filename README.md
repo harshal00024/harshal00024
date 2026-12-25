@@ -7,7 +7,7 @@ I design, build, and scale reliable cloud infrastructure and automated delivery 
 ---
 
 ### ⭐ Featured Project: **PatchOps**
-Enterprise Multi-OS & Windows patching orchestration platform built for **3,000+ servers** (Ubuntu, Debian, RHEL, Oracle Linux, Amazon 2023, Fedora, SUSE, Windows Server).
+Enterprise Multi-OS & Windows patching orchestration platform built for **high-scale enterprise fleets** (Ubuntu, Debian, RHEL, Oracle Linux, Amazon 2023, Fedora, SUSE, Windows Server).
 - **Stack:** Python 3.13 (FastAPI) · React 19 + Vite 8 + Tailwind CSS 4 · PostgreSQL 16 · Redis 7 + ARQ · AsyncSSH · WinRM · Ansible Core · Docker Compose · Kubernetes (GKE)
 - **Highlights:** 12-step patching pipeline, SSH Bastion tunneling, Rolling Waves & Canary Rings, ServiceNow CHG/INC automation, AD/OpenLDAP RBAC, Fernet AES Vault (SSH, AWS S3, Azure SP, GCP SA, CIFS/SMB), Excel/OneDrive/S3/NFS/CIFS sync, Audit Archiving, and Prometheus `/metrics`
 - **DevSecOps CI/CD:** GitHub Actions (daily scheduled scans), `pytest` (60 tests), `vitest`, Gitleaks (+ pre-commit hook), Bandit, Ruff, Trivy, `pip-audit`, `npm audit`, Dependabot, and private GHCR images
